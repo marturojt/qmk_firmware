@@ -31,7 +31,12 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 //#define TAPPING_FORCE_HOLD
 //#define TAPPING_TERM 100
 
-#define SPLIT_WPM_ENABLE
+// The right OLED pet needs to know when you are typing (see pet.c)
+#define SPLIT_ACTIVITY_ENABLE
+
+// Per-key tapping term: lets the Shift/Enter key use a shorter tap window
+// than the layer-tap keys (see get_tapping_term in keymap.c)
+#define TAPPING_TERM_PER_KEY
 // #define TAPPING_FORCE_HOLD
 // #define TAPPING_TERM 150
 
